@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 1200,
+    "category": "Elektronika",
+    "description": "Yüksək performanslı laptop, proqramlaşdırma və gündəlik istifadə üçün uyğundur.",
+    "quantity": 30
+  },
+  {
+    "id": 2,
+    "name": "Telefon",
+    "price": 800,
+    "category": "Elektronika",
+    "description": "Güclü kamera və sürətli prosessorla təchiz olunmuş smartfon.",
+    "quantity": 14
+  },
+  {
+    "id": 3,
+    "name": "Qulaqlıq",
+    "price": 150,
+    "category": "Aksesuar",
+    "description": "Rahat və keyfiyyətli səs verən simsiz qulaqlıq.",
+    "quantity": 2
+  },
+  {
+    "id": 4,
+    "name": "Smart Saat",
+    "price": 300,
+    "category": "Elektronika",
+    "description": "Sağlamlıq göstəricilərini ölçən və bildirişləri göstərən ağıllı saat.",
+    "quantity": 60
+  },
+  {
+    "id": 5,
+    "name": "Klaviatura",
+    "price": 100,
+    "category": "Aksesuar",
+    "description": "Rahat yazı üçün nəzərdə tutulmuş mexaniki klaviatura.",
+    "quantity": 16
+  },
+  {
+    "id": 6,
+    "name": "Mouse",
+    "price": 90,
+    "category": "Aksesuar",
+    "description": "Erqonomik və sürətli mexaniki mouse.",
+    "quantity": 2
+  },
+  {
+    "id": 7,
+    "name": "Monitor",
+    "price": 400,
+    "category": "Elektronika",
+    "description": "Full HD və yüksək rəng keyfiyyəti ilə monitor.",
+    "quantity": 8
+  },
+  {
+    "id": 8,
+    "name": "Printer",
+    "price": 350,
+    "category": "Elektronika",
+    "description": "Ev və ofis üçün sürətli printer.",
+    "quantity": 5
+  },
+  {
+    "id": 9,
+    "name": "Powerbank",
+    "price": 80,
+    "category": "Aksesuar",
+    "description": "Portativ enerji bankı, smartfon və cihazlar üçün uyğundur.",
+    "quantity": 20
+  },
+  {
+    "id": 10,
+    "name": "USB Flash",
+    "price": 40,
+    "category": "Aksesuar",
+    "description": "Faylları saxlamaq və daşımaq üçün USB Flash sürücü.",
+    "quantity": 50
+  }
+]
